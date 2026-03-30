@@ -1,0 +1,29 @@
+evoluna/
+│
+├── main.py                 # Punto de entrada
+├── config.py               # Configuración (modelo, BD, etc.)
+├── requirements.txt        # Dependencias
+│
+├── core/
+│   ├── __init__.py
+│   ├── orquestador.py      # Coordina todo
+│   ├── memoria.py          # Manejo de ChromaDB
+│   ├── perfil.py           # Perfil de usuario
+│   └── modelo.py           # Conexión con Ollama/Llama
+│
+├── modulos/
+│   ├── __init__.py
+│   ├── recomendador.py     # Recomendaciones culturales
+│   ├── emociones.py        # Detección de estado de ánimo
+│   ├── habitos.py          # Seguimiento de hábitos
+│   └── sorpresa.py         # Modo descubrimiento
+│
+├── datos/
+│   ├── perfiles/           # Perfiles de usuario (JSON)
+│   └── chroma_db/          # Base de datos vectorial
+│
+├── tests/
+│   └── test_basico.py      # Pruebas iniciales
+│
+└── docs/
+    └── arquitectura.md     # Documentación
